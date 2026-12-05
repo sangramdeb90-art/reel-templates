@@ -1,0 +1,43 @@
+{
+  "n": 11,
+  "slug": "video-essay-explainer",
+  "name": "Video Essay Explainer",
+  "tagline": "One clean sans font, newspaper headline cut-outs, counting numbers and arrows that point at the evidence.",
+  "footage": "Original colour, light teal-orange (022 amount 0.5).",
+  "palette": {
+    "accent": "#FF9F0A",
+    "text": "#FFFFFF",
+    "footage": "natural colour"
+  },
+  "fonts": "Clean tech modern, one font throughout (148).",
+  "background_text": "None.",
+  "captions": "Typewriter snap captions (102).",
+  "motion": "Headline cut-out (135), odometer stat (128), arrow tracker (134), one every 8-10 s.",
+  "sound": "Low music ducked under the voice if you add a track (142).",
+  "best_for": "Deep-dive facts, history of a supplement, \"why X happens\".",
+  "skills": [
+    "004",
+    "006",
+    "010",
+    "148",
+    "022",
+    "135",
+    "128",
+    "134",
+    "102",
+    "105",
+    "139",
+    "030"
+  ],
+  "sets": {
+    "022.amount": "0.5"
+  },
+  "folder": "formats/11_video-essay-explainer",
+  "preview": "formats/11_video-essay-explainer/preview.png",
+  "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,148,022,135,128,134,102,105,139,030 \"<video>\" --set 022.amount=0.5",
+  "prompts": [
+    "make a reel in format 11",
+    "format 11",
+    "video essay explainer style"
+  ]
+}

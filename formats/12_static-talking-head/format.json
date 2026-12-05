@@ -1,0 +1,36 @@
+{
+  "n": 12,
+  "slug": "static-talking-head",
+  "name": "Static Talking Head",
+  "tagline": "One locked shot, no jump cuts, no b-roll: just you and calm lowercase caption blocks slightly off-centre.",
+  "footage": "Original, untouched; only retakes removed (006), no silence chopping.",
+  "palette": {
+    "accent": "#FFFFFF",
+    "text": "#FFFFFF",
+    "footage": "natural colour"
+  },
+  "fonts": "Inter / Poppins regular (106 default).",
+  "background_text": "None.",
+  "captions": "Minimal lowercase blocks of up to 6 words, a little above centre (106 max_words=6 y=62).",
+  "motion": "None on purpose: the honesty is the hook.",
+  "sound": "Voice only.",
+  "best_for": "Personal stories, honest advice, confessions, coaching talk.",
+  "skills": [
+    "006",
+    "010",
+    "106",
+    "030"
+  ],
+  "sets": {
+    "106.max_words": "6",
+    "106.y": "62"
+  },
+  "folder": "formats/12_static-talking-head",
+  "preview": "formats/12_static-talking-head/preview.png",
+  "recipe": "python3 \"$VES/_core/ves.py\" recipe 006,010,106,030 \"<video>\" --set 106.max_words=6 --set 106.y=62",
+  "prompts": [
+    "make a reel in format 12",
+    "format 12",
+    "static talking head style"
+  ]
+}

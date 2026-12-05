@@ -1,0 +1,42 @@
+{
+  "n": 9,
+  "slug": "split-stack-retention",
+  "name": "Split Stack Retention",
+  "tagline": "You on top, satisfying b-roll or gameplay underneath, phrase-jumping captions on the seam, a cut every few seconds.",
+  "footage": "Original colour, 50/50 top-bottom stack (110 me=top); bottom = any looping b-roll, gameplay or satisfying clip.",
+  "palette": {
+    "accent": "#FFD23F",
+    "text": "#FFFFFF",
+    "footage": "natural colour"
+  },
+  "fonts": "Bold viral impact (147).",
+  "background_text": "None.",
+  "captions": "White phrase captions with a jumping colour pill on the key word, sitting on the split line (094 y=50).",
+  "motion": "Pattern interrupt every ~4 s (108).",
+  "sound": "Pop on interrupts (139).",
+  "best_for": "Storytime, facts, long explanations that need extra retention.",
+  "skills": [
+    "004",
+    "006",
+    "010",
+    "147",
+    "110",
+    "108",
+    "094",
+    "139",
+    "030"
+  ],
+  "sets": {
+    "110.me": "top",
+    "110.with": "<bottom clip: b-roll / gameplay>",
+    "094.y": "50"
+  },
+  "folder": "formats/09_split-stack-retention",
+  "preview": "formats/09_split-stack-retention/preview.png",
+  "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,147,110,108,094,139,030 \"<video>\" --set 110.me=top --set 110.with=<bottom clip: b-roll / gameplay> --set 094.y=50",
+  "prompts": [
+    "make a reel in format 9",
+    "format 9",
+    "split stack retention style"
+  ]
+}

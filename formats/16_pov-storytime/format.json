@@ -1,0 +1,41 @@
+{
+  "n": 16,
+  "slug": "pov-storytime",
+  "name": "POV Storytime",
+  "tagline": "POV hook text up top, DM and comment pop-ups that drive the story, typewriter captions, loops back to the start.",
+  "footage": "Original colour.",
+  "palette": {
+    "accent": "#34C759",
+    "text": "#FFFFFF",
+    "footage": "natural colour"
+  },
+  "fonts": "Bold viral impact (147).",
+  "background_text": "None.",
+  "captions": "Typewriter captions placed high (102 y=24) so pop-ups own the middle.",
+  "motion": "iMessage/DM pop-ups (126), comment-reply sticker (127), seamless loop (109).",
+  "sound": "Notification pops (139).",
+  "best_for": "\"POV: your coach sees your diet\", storytimes, replying to comments.",
+  "skills": [
+    "004",
+    "006",
+    "010",
+    "147",
+    "126",
+    "127",
+    "102",
+    "109",
+    "139",
+    "030"
+  ],
+  "sets": {
+    "102.y": "24"
+  },
+  "folder": "formats/16_pov-storytime",
+  "preview": "formats/16_pov-storytime/preview.png",
+  "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,147,126,127,102,109,139,030 \"<video>\" --set 102.y=24",
+  "prompts": [
+    "make a reel in format 16",
+    "format 16",
+    "pov storytime style"
+  ]
+}

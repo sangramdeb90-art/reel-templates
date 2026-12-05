@@ -1,0 +1,37 @@
+{
+  "n": 15,
+  "slug": "beat-sync-montage",
+  "name": "Beat-Sync Montage",
+  "tagline": "No talking: speed ramps locked to the beat, flash frames on drops, shake and motion blur, loops back to the start.",
+  "footage": "Original colour, speed-ramped to the music (116).",
+  "palette": {
+    "accent": "#FFFFFF",
+    "text": "#FFFFFF",
+    "footage": "natural colour"
+  },
+  "fonts": "None needed.",
+  "background_text": "None.",
+  "captions": "None.",
+  "motion": "Velocity warp (116), beat flash (114), impact shake (115), motion blur (143), seamless loop (109).",
+  "sound": "The track carries it.",
+  "best_for": "Workout montages, PR attempts, car/gym b-roll edits.",
+  "skills": [
+    "116",
+    "114",
+    "115",
+    "143",
+    "109",
+    "030"
+  ],
+  "sets": {
+    "116.music": "<track.mp3>"
+  },
+  "folder": "formats/15_beat-sync-montage",
+  "preview": "formats/15_beat-sync-montage/preview.png",
+  "recipe": "python3 \"$VES/_core/ves.py\" recipe 116,114,115,143,109,030 \"<video>\" --set 116.music=<track.mp3>",
+  "prompts": [
+    "make a reel in format 15",
+    "format 15",
+    "beat-sync montage style"
+  ]
+}

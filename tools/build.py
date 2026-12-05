@@ -98,6 +98,83 @@ FORMATS = [
          sound='Whoosh on the wall, boom on the drop (139, 140).', best_for='Hooks that need to stop the scroll, motivation.',
          skills=['004', '006', '010', '147', '023', '121', '101', '105', '114', '139', '140', '030'],
          sets={'121.start': '0', '121.dur': '3'}),
+    # ---- 9+: styles trending on YouTube Shorts (Dec 2026 research, see README "Why these formats")
+    dict(n=9, slug='split-stack-retention', name='Split Stack Retention',
+         tagline='You on top, satisfying b-roll or gameplay underneath, phrase-jumping captions on the seam, a cut every few seconds.',
+         footage='Original colour, 50/50 top-bottom stack (110 me=top); bottom = any looping b-roll, gameplay or satisfying clip.',
+         palette={'accent': '#FFD23F', 'text': '#FFFFFF', 'footage': 'natural colour'},
+         fonts='Bold viral impact (147).', background_text='None.',
+         captions='White phrase captions with a jumping colour pill on the key word, sitting on the split line (094 y=50).',
+         motion='Pattern interrupt every ~4 s (108).', sound='Pop on interrupts (139).',
+         best_for='Storytime, facts, long explanations that need extra retention.',
+         skills=['004', '006', '010', '147', '110', '108', '094', '139', '030'],
+         sets={'110.me': 'top', '110.with': '<bottom clip: b-roll / gameplay>', '094.y': '50'}),
+    dict(n=10, slug='greenscreen-explainer', name='Green-Screen Explainer',
+         tagline='Your screenshots, charts and photos fill the frame; you are cut out at the bottom corner, swapping sides with each new visual.',
+         footage='Visuals full-frame, you cut out with AI (no green screen) and parked bottom-left/right (175).',
+         palette={'accent': '#64D2FF', 'text': '#FFFFFF', 'footage': 'your visuals'},
+         fonts='Clean tech modern (148).', background_text='Your images (study, chart, tweet, product).',
+         captions='Full-sentence frosted-glass capsule captions near the top so they never cover the visual focus (095 y=20).',
+         motion='New visual + side swap every 4-6 s with a quick slide (175).', sound='Clean voice, soft pops on swaps.',
+         best_for='Science-backed fitness claims, news, reacting to a post or study.',
+         skills=['004', '006', '010', '148', '175', '095', '139', '030'],
+         sets={'175.images': '<img1.png|img2.png|...>', '175.every': '5', '175.outline': '10', '095.y': '20'}),
+    dict(n=11, slug='video-essay-explainer', name='Video Essay Explainer',
+         tagline='One clean sans font, newspaper headline cut-outs, counting numbers and arrows that point at the evidence.',
+         footage='Original colour, light teal-orange (022 amount 0.5).',
+         palette={'accent': '#FF9F0A', 'text': '#FFFFFF', 'footage': 'natural colour'},
+         fonts='Clean tech modern, one font throughout (148).', background_text='None.',
+         captions='Typewriter snap captions (102).',
+         motion='Headline cut-out (135), odometer stat (128), arrow tracker (134), one every 8-10 s.',
+         sound='Low music ducked under the voice if you add a track (142).',
+         best_for='Deep-dive facts, history of a supplement, "why X happens".',
+         skills=['004', '006', '010', '148', '022', '135', '128', '134', '102', '105', '139', '030'],
+         sets={'022.amount': '0.5'}),
+    dict(n=12, slug='static-talking-head', name='Static Talking Head',
+         tagline='One locked shot, no jump cuts, no b-roll: just you and calm lowercase caption blocks slightly off-centre.',
+         footage='Original, untouched; only retakes removed (006), no silence chopping.',
+         palette={'accent': '#FFFFFF', 'text': '#FFFFFF', 'footage': 'natural colour'},
+         fonts='Inter / Poppins regular (106 default).', background_text='None.',
+         captions='Minimal lowercase blocks of up to 6 words, a little above centre (106 max_words=6 y=62).',
+         motion='None on purpose: the honesty is the hook.', sound='Voice only.',
+         best_for='Personal stories, honest advice, confessions, coaching talk.',
+         skills=['006', '010', '106', '030'], sets={'106.max_words': '6', '106.y': '62'}),
+    dict(n=13, slug='transformation-after-first', name='Transformation (After First)',
+         tagline='Show the result in second one, then rewind: before/after collage, wipe slider, freeze-frame outline and shutter hits.',
+         footage='Original colour; opens on the "after" photo/clip.',
+         palette={'accent': '#FFD23F', 'text': '#FFFFFF', 'footage': 'natural colour'},
+         fonts='Bold viral impact (147).', background_text='None.',
+         captions='Elastic bounce captions (101).',
+         motion='Then/now collage (123), before/after wipe (049), freeze-frame white outline (113), flash frames (114).',
+         sound='Camera shutter on reveals (141).', best_for='Body transformations, room/gym makeovers, progress updates.',
+         skills=['004', '010', '147', '123', '049', '113', '114', '141', '101', '105', '030'],
+         sets={'123.then': '<before.jpg>', '123.now': '<after.jpg>', '123.then_label': 'DAY 1', '123.now_label': 'DAY 90',
+               '049.after': '<after clip or photo>'}),
+    dict(n=14, slug='documentary-cinematic', name='Documentary Cinematic',
+         tagline='Phone-first cinematic: one restrained film grade, slow push-ins, grain and glow, captions only where needed.',
+         footage='Teal-orange film grade (022 amount 0.6), 35 mm grain + halation (025), slow Ken Burns push (032).',
+         palette={'accent': '#F2C48D', 'text': '#FFFFFF', 'footage': 'cinematic colour'},
+         fonts='Editorial (149).', background_text='None.',
+         captions='Minimal lowercase captions (106).', motion='Slow push-ins only.', sound='Natural sound, soft ambience.',
+         best_for='Day-in-the-life, journeys, training montages with a voice-over.',
+         skills=['004', '006', '010', '149', '022', '025', '032', '106', '105', '030'], sets={'022.amount': '0.6'}),
+    dict(n=15, slug='beat-sync-montage', name='Beat-Sync Montage',
+         tagline='No talking: speed ramps locked to the beat, flash frames on drops, shake and motion blur, loops back to the start.',
+         footage='Original colour, speed-ramped to the music (116).',
+         palette={'accent': '#FFFFFF', 'text': '#FFFFFF', 'footage': 'natural colour'},
+         fonts='None needed.', background_text='None.', captions='None.',
+         motion='Velocity warp (116), beat flash (114), impact shake (115), motion blur (143), seamless loop (109).',
+         sound='The track carries it.', best_for='Workout montages, PR attempts, car/gym b-roll edits.',
+         skills=['116', '114', '115', '143', '109', '030'], sets={'116.music': '<track.mp3>'}),
+    dict(n=16, slug='pov-storytime', name='POV Storytime',
+         tagline='POV hook text up top, DM and comment pop-ups that drive the story, typewriter captions, loops back to the start.',
+         footage='Original colour.',
+         palette={'accent': '#34C759', 'text': '#FFFFFF', 'footage': 'natural colour'},
+         fonts='Bold viral impact (147).', background_text='None.',
+         captions='Typewriter captions placed high (102 y=24) so pop-ups own the middle.',
+         motion='iMessage/DM pop-ups (126), comment-reply sticker (127), seamless loop (109).',
+         sound='Notification pops (139).', best_for='"POV: your coach sees your diet", storytimes, replying to comments.',
+         skills=['004', '006', '010', '147', '126', '127', '102', '109', '139', '030'], sets={'102.y': '24'}),
 ]
 
 
@@ -236,7 +313,7 @@ def badge(img, f, gfx):
 
 
 def draw(f, gfx):
-    from PIL import Image, ImageDraw
+    from PIL import Image, ImageDraw, ImageFilter
     s = f['slug']
     if s == 'mono-gold-depth':
         bg, pe, m = scene(True)
@@ -291,6 +368,90 @@ def draw(f, gfx):
         for im in ims:
             im = im.resize((int(im.width * k), int(im.height * k))); fr.alpha_composite(im, ((W - im.width) // 2, int(y))); y += im.height * .82
         return compose(bg, pe, m, None, fr)
+    if s == 'split-stack-retention':
+        bg, pe, m = scene(False, seed=2)
+        top = compose(bg, pe, m).resize((W, H // 2 + 200)).crop((0, 100, W, 100 + H // 2))
+        out = Image.new('RGBA', (W, H), (0, 0, 0, 255)); out.paste(top, (0, 0))
+        low = Image.new('RGB', (W, H // 2)); d = ImageDraw.Draw(low)                     # gameplay-like runner lanes
+        for y in range(H // 2):
+            d.line([(0, y), (W, y)], fill=(60 + y // 12, 150, 230 - y // 8))
+        for i in range(3):
+            d.polygon([(W * (0.2 + 0.3 * i), H // 2), (W * (0.33 + 0.17 * i), 0), (W * (0.37 + 0.17 * i), 0), (W * (0.3 + 0.3 * i), H // 2)], fill=(90, 90, 100))
+        d.rounded_rectangle([W * .44, H * .3, W * .56, H * .45], 30, fill=(255, 120, 40)); out.paste(low, (0, H // 2 + 6))
+        out.alpha_composite(caption(gfx, ['NOBODY', 'TELLS', 'YOU'], {1}, style='punch', font='montserrat-black', size=120, y=0.5))
+        return out
+    if s == 'greenscreen-explainer':
+        bg, pe, m = scene(False, seed=9)
+        vis = Image.new('RGBA', (W, H), (245, 246, 250, 255)); d = ImageDraw.Draw(vis)
+        d.rectangle([0, 0, W, 300], fill=(30, 64, 175)); j = gfx.text_img('JOURNAL OF SPORTS SCIENCE', 'inter-bold', 46); vis.alpha_composite(j, (60, 150))
+        t = gfx.text_img('Creatine improves', 'inter-extrabold', 78, fill='#111111'); vis.alpha_composite(t, (60, 360))
+        t = gfx.text_img('short-term memory', 'inter-extrabold', 78, fill='#111111'); vis.alpha_composite(t, (60, 450))
+        for i, hgt in enumerate([180, 260, 340, 470]):
+            d.rectangle([90 + i * 150, 1250 - hgt, 200 + i * 150, 1250], fill=(30, 64, 175) if i < 3 else (255, 159, 10))
+        sc = 0.62; small = compose(Image.new('RGB', (W, H), (0, 0, 0)), pe, m).resize((int(W * sc), int(H * sc)))
+        ms = m.resize(small.size); edge = ms.point(lambda v: 255 if v > 30 else 0).filter(ImageFilter.MaxFilter(15))
+        x0 = int(W * 0.74 - small.width / 2); y0 = H - small.height
+        vis.paste((255, 255, 255, 255), (x0, y0, x0 + small.width, y0 + small.height), edge); vis.paste(small, (x0, y0), ms)
+        cap = gfx.glass_card(820, 140, 70, tint=(20, 20, 24, 170)); t = gfx.text_img('Even a 5 g dose helped', 'inter-bold', 62); cap.alpha_composite(t, (410 - t.width // 2, 70 - t.height // 2))
+        gfx.place(vis, cap, W / 2, 680)
+        return vis
+    if s == 'video-essay-explainer':
+        bg, pe, m = scene(False, seed=12)
+        fr = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        paper = gfx.rounded(860, 380, 8, (240, 234, 220, 255)); d = ImageDraw.Draw(paper)
+        a = gfx.text_img('THE DAILY GAINS', 'playfair', 52, fill='#222222'); paper.alpha_composite(a, (430 - a.width // 2, 24)); d.line([(40, 100), (820, 100)], fill='#222', width=3)
+        b = gfx.text_img('Protein myths cost', 'inter-extrabold', 70, fill='#111111'); paper.alpha_composite(b, (40, 130))
+        b = gfx.text_img('lifters 2 years', 'inter-extrabold', 70, fill='#111111'); paper.alpha_composite(b, (40, 220))
+        gfx.place(fr, paper, W / 2, H * 0.2, rotate=-3)
+        num = gfx.text_img('1.6 g/kg', 'inter-extrabold', 150, fill='#FF9F0A', stroke=6, stroke_fill='#000'); gfx.place(fr, num, W * 0.5, H * 0.62)
+        gfx.draw_path(fr, gfx.bezier((W * 0.88, H * 0.5), (W * 0.95, H * 0.42), (W * 0.72, H * 0.42)), '#FF9F0A', 12, head=True)
+        fr.alpha_composite(caption(gfx, ['the', 'real', 'number'], {2}, hl='#FF9F0A', style='flat', font='inter-bold', size=90))
+        return compose(bg, pe, m, None, fr)
+    if s == 'static-talking-head':
+        bg, pe, m = scene(False, seed=7)
+        return compose(bg, pe, m, None, caption(gfx, ['i', 'almost', 'quit', 'the', 'gym', 'twice'], set(), style='flat', font='inter-semibold', size=76, y=0.62))
+    if s == 'transformation-after-first':
+        out = Image.new('RGBA', (W, H), (12, 12, 14, 255))
+        for i, (lab, seed, mood) in enumerate([('DAY 1', 13, 0.6), ('DAY 90', 2, 1.0)]):
+            bg, pe, m = scene(i == 0, seed=seed, mood=mood)
+            half = compose(bg, pe, m).crop((0, 300, W, 300 + H // 2 - 8)).resize((W // 2 - 8, H // 2 - 8))
+            half = half.resize((W, H // 2 - 8)) if False else half
+            panel = compose(bg, pe, m).resize((W // 2 - 6, H // 2 + 200)).crop((0, 100, W // 2 - 6, 100 + H - 300))
+            out.paste(panel, (i * (W // 2 + 6), 150))
+            t = gfx.text_img(lab, 'anton', 110, fill='#FFD23F' if i else '#FFFFFF', stroke=6, stroke_fill='#000')
+            gfx.place(out, t, W * (0.25 + 0.5 * i), 260)
+        d = ImageDraw.Draw(out); d.rectangle([W // 2 - 3, 150, W // 2 + 3, H - 150], fill='#FFFFFF')
+        out.alpha_composite(caption(gfx, ['90', 'DAYS', 'LATER'], {1}, style='3d', size=130, y=0.86))
+        return out
+    if s == 'documentary-cinematic':
+        bg, pe, m = scene(False, seed=14)
+        from PIL import ImageEnhance
+        warm = Image.merge('RGB', [c.point(lambda v, a=a: min(255, int(v * a))) for c, a in zip(bg.split(), (1.12, 1.0, 0.86))])
+        img = compose(warm, pe, m).resize((int(W * 1.08), int(H * 1.08))).crop((40, 60, 40 + W, 60 + H))
+        img = Image.alpha_composite(img, Image.fromarray(__import__('numpy').random.default_rng(1).integers(0, 40, (H, W), dtype='uint8')).convert('RGBA').point(lambda v: v) if False else img)
+        img.alpha_composite(caption(gfx, ['5', 'am.', 'nobody', 'watching.'], set(), style='flat', font='playfair', size=80, y=0.8))
+        st = gfx.text_img('MUMBAI · 05:02 AM', 'inter-semibold', 40, fill='#F2C48D'); img.alpha_composite(st, (60, 1330))
+        return img
+    if s == 'beat-sync-montage':
+        bg, pe, m = scene(False, seed=15)
+        img = compose(bg, pe, m).filter(ImageFilter.BoxBlur(0))
+        streak = img.filter(ImageFilter.GaussianBlur(18)); img = Image.blend(img, streak, 0.45)
+        fl = Image.new('RGBA', (W, H), (255, 255, 255, 70)); img.alpha_composite(fl)
+        d = ImageDraw.Draw(img)
+        for i in range(24):                                                      # beat markers
+            x = 80 + i * 39; hh = [40, 90, 60, 140, 70][i % 5]; d.rounded_rectangle([x, H - 260 - hh, x + 22, H - 260], 8, fill=(255, 255, 255, 230))
+        return img.rotate(2.5, resample=Image.BICUBIC, expand=False, fillcolor=(0, 0, 0))
+    if s == 'pov-storytime':
+        bg, pe, m = scene(False, seed=16)
+        fr = caption(gfx, ['POV:', 'your', 'coach', 'sees', 'your', 'cart'], {0}, hl='#34C759', style='punch', font='montserrat-black', size=82, y=0.24)
+        n = gfx.glass_card(900, 190, 46, tint=(245, 245, 247, 235)); d = ImageDraw.Draw(n)
+        d.rounded_rectangle([30, 40, 130, 140], 24, fill='#34C759')
+        a = gfx.text_img('Coach', 'inter-bold', 44, fill='#111111'); n.alpha_composite(a, (160, 36))
+        b = gfx.text_img('Bro... 4 tubs of ice cream?', 'inter', 40, fill='#333333'); n.alpha_composite(b, (160, 100))
+        gfx.place(fr, n, W / 2, H * 0.40)
+        c = gfx.rounded(700, 130, 30, (255, 255, 255, 240)); a = gfx.text_img('@fitfan_21: is cheat day real?', 'inter-semibold', 38, fill='#111'); c.alpha_composite(a, (30, 65 - a.height // 2))
+        gfx.place(fr, c, W * 0.55, H * 0.72, rotate=-2)
+        return compose(bg, pe, m, None, fr)
     raise SystemExit(f'no preview for {s}')
 
 
@@ -304,7 +465,7 @@ def previews():
         small = img.convert('RGB').resize((540, 960), Image.LANCZOS)
         small.save(os.path.join(ROOT, folder(f), 'preview.png'), optimize=True)
         thumbs.append(small.resize((270, 480), Image.LANCZOS))
-    cols = 4; rows = math.ceil(len(thumbs) / cols)
+    cols = 8 if len(thumbs) > 8 else 4; rows = math.ceil(len(thumbs) / cols)
     sheet = Image.new('RGB', (cols * 270 + (cols + 1) * 16, rows * 480 + (rows + 1) * 16), (18, 18, 20))
     for i, t in enumerate(thumbs):
         sheet.paste(t, (16 + (i % cols) * 286, 16 + (i // cols) * 496))
@@ -315,7 +476,8 @@ def previews():
 
 def write_docs():
     index = {'_how': 'User says "format N" -> formats[N]. Run its skills as one recipe with the video-editing-skills engine, '
-                     'applying sets as --set id.param=value. Replace the example words with words from the actual video.',
+                     'applying sets as --set id.param=value. Values in <angle brackets> are placeholders: fill them from the user (their clips/images/track) '
+                     'or ask once. Replace example words with words from the actual video.',
              'skills_repo': 'https://github.com/sangramdeb90-art/video-editing-skills', 'formats': {}}
     for f in FORMATS:
         d = os.path.join(ROOT, folder(f)); os.makedirs(d, exist_ok=True)
@@ -382,7 +544,16 @@ Previews are mock-ups drawn with the same fonts and 3D text engine (a stand-in p
 git clone https://github.com/sangramdeb90-art/reel-templates ~/reel-templates
 python3 ~/reel-templates/install.py      # adds the reel-formats skill to ~/.claude/skills
 ```
-Needs the skills repo installed too (`python3 ~/video-editing-skills/install.py`). Formats 1-3 use skills 173-174 (added Dec 2026).
+Needs the skills repo installed too (`python3 ~/video-editing-skills/install.py`). Formats 1-3 use skills 173-174 and format 10 uses 175 (added Dec 2026).
+
+## Why formats 9-16
+They follow the Shorts styles most cited as working in late 2026: split-screen \"stack\" edits for retention, green-screen
+explainers with side swaps, video-essay graphics, calm static talking heads, after-first transformations, phone-first
+cinematic/documentary looks, beat-synced montages and POV storytimes. Caption rules everywhere: bold sans, white with a
+yellow accent, 2-5 words, kept out of the bottom 20% and right edge (skill 105). Sources:
+[OpusClip: 11 editing aesthetics 2026](https://www.opus.pro/blog/editing-aesthetics-dominating-short-form-2026),
+[Teleprompter: trending Shorts formats 2026](https://www.teleprompter.com/blog/trending-youtube-shorts),
+[Blitzcut: caption style for Shorts 2026](https://blitzcutai.com/blog/best-caption-style-youtube-shorts-2026).
 
 ## Add your own format
 Drop reference screenshots in `references/`, then ask Claude: "add format 9 from references/my-style.jpg". It appends to

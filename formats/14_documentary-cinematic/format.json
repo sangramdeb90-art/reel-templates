@@ -1,0 +1,41 @@
+{
+  "n": 14,
+  "slug": "documentary-cinematic",
+  "name": "Documentary Cinematic",
+  "tagline": "Phone-first cinematic: one restrained film grade, slow push-ins, grain and glow, captions only where needed.",
+  "footage": "Teal-orange film grade (022 amount 0.6), 35 mm grain + halation (025), slow Ken Burns push (032).",
+  "palette": {
+    "accent": "#F2C48D",
+    "text": "#FFFFFF",
+    "footage": "cinematic colour"
+  },
+  "fonts": "Editorial (149).",
+  "background_text": "None.",
+  "captions": "Minimal lowercase captions (106).",
+  "motion": "Slow push-ins only.",
+  "sound": "Natural sound, soft ambience.",
+  "best_for": "Day-in-the-life, journeys, training montages with a voice-over.",
+  "skills": [
+    "004",
+    "006",
+    "010",
+    "149",
+    "022",
+    "025",
+    "032",
+    "106",
+    "105",
+    "030"
+  ],
+  "sets": {
+    "022.amount": "0.6"
+  },
+  "folder": "formats/14_documentary-cinematic",
+  "preview": "formats/14_documentary-cinematic/preview.png",
+  "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,149,022,025,032,106,105,030 \"<video>\" --set 022.amount=0.6",
+  "prompts": [
+    "make a reel in format 14",
+    "format 14",
+    "documentary cinematic style"
+  ]
+}
