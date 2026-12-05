@@ -1,0 +1,44 @@
+{
+  "n": 8,
+  "slug": "kinetic-wall-hook",
+  "name": "Kinetic Wall Hook",
+  "tagline": "Moody gym grade, full-screen kinetic word wall on the hook, elastic bounce captions, beat flashes.",
+  "footage": "Moody dark gym grade (023), skin keeps colour.",
+  "palette": {
+    "accent": "#FFD23F",
+    "text": "#FFFFFF",
+    "footage": "moody colour"
+  },
+  "fonts": "Anton / Montserrat Black / Bebas mix (147).",
+  "background_text": "Kinetic typography wall over a dimmed frame for the first line (121).",
+  "captions": "Elastic overshoot captions (101).",
+  "motion": "Beat flash frames on the drop (114).",
+  "sound": "Whoosh on the wall, boom on the drop (139, 140).",
+  "best_for": "Hooks that need to stop the scroll, motivation.",
+  "skills": [
+    "004",
+    "006",
+    "010",
+    "147",
+    "023",
+    "121",
+    "101",
+    "105",
+    "114",
+    "139",
+    "140",
+    "030"
+  ],
+  "sets": {
+    "121.start": "0",
+    "121.dur": "3"
+  },
+  "folder": "formats/08_kinetic-wall-hook",
+  "preview": "formats/08_kinetic-wall-hook/preview.png",
+  "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,147,023,121,101,105,114,139,140,030 \"<video>\" --set 121.start=0 --set 121.dur=3",
+  "prompts": [
+    "make a reel in format 8",
+    "format 8",
+    "kinetic wall hook style"
+  ]
+}

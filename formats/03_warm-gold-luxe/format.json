@@ -1,0 +1,46 @@
+{
+  "n": 3,
+  "slug": "warm-gold-luxe",
+  "name": "Warm Gold Luxe",
+  "tagline": "Warm sepia-mono footage, gold metallic captions, soft editorial serif, cinematic glow.",
+  "footage": "Warm-toned monochrome (173 tone=warm, low contrast) + halation glow (144).",
+  "palette": {
+    "accent": "#E8C170",
+    "text": "#F7F1E3",
+    "footage": "warm monochrome"
+  },
+  "fonts": "Editorial serif + clean sans (149).",
+  "background_text": "One elegant gold word behind the presenter at the key line (174 colors gold/cream).",
+  "captions": "Gold metallic bevel captions (093) in the safe band.",
+  "motion": "Slow, no shake; light leak on the opening (146).",
+  "sound": "Soft risers only.",
+  "best_for": "Mindset, lifestyle, premium coaching, storytelling.",
+  "skills": [
+    "004",
+    "006",
+    "010",
+    "149",
+    "173",
+    "144",
+    "146",
+    "174",
+    "093",
+    "105",
+    "030"
+  ],
+  "sets": {
+    "173.tone": "warm",
+    "173.contrast": "1.1",
+    "174.colors": "#E8C170,#F7F1E3",
+    "174.font": "playfair",
+    "174.upper": "false"
+  },
+  "folder": "formats/03_warm-gold-luxe",
+  "preview": "formats/03_warm-gold-luxe/preview.png",
+  "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,149,173,144,146,174,093,105,030 \"<video>\" --set 173.tone=warm --set 173.contrast=1.1 --set 174.colors=#E8C170,#F7F1E3 --set 174.font=playfair --set 174.upper=false",
+  "prompts": [
+    "make a reel in format 3",
+    "format 3",
+    "warm gold luxe style"
+  ]
+}

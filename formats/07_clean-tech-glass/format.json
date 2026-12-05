@@ -1,0 +1,39 @@
+{
+  "n": 7,
+  "slug": "clean-tech-glass",
+  "name": "Clean Tech Glass",
+  "tagline": "Natural colour, frosted-glass caption capsules, glass stat pills and counting numbers.",
+  "footage": "Original colour, slight warmth.",
+  "palette": {
+    "accent": "#64D2FF",
+    "text": "#FFFFFF",
+    "footage": "natural colour"
+  },
+  "fonts": "Clean tech modern (148).",
+  "background_text": "None.",
+  "captions": "Frosted-glass capsule captions (095).",
+  "motion": "Glass stat pills (138), odometer counters (128).",
+  "sound": "Subtle pops.",
+  "best_for": "Data, science, product and app explainers.",
+  "skills": [
+    "004",
+    "006",
+    "010",
+    "148",
+    "095",
+    "105",
+    "138",
+    "128",
+    "139",
+    "030"
+  ],
+  "sets": {},
+  "folder": "formats/07_clean-tech-glass",
+  "preview": "formats/07_clean-tech-glass/preview.png",
+  "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,148,095,105,138,128,139,030 \"<video>\"",
+  "prompts": [
+    "make a reel in format 7",
+    "format 7",
+    "clean tech glass style"
+  ]
+}
