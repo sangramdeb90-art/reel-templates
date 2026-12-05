@@ -1,0 +1,46 @@
+{
+  "n": 2,
+  "slug": "mono-red-alert",
+  "name": "Mono Red Alert",
+  "tagline": "Black & white footage, red/white 3D words behind you, bold punch captions, camera shake on hits.",
+  "footage": "Black & white, crushed blacks (173 contrast 1.45, no tint).",
+  "palette": {
+    "accent": "#FF3B30",
+    "text": "#FFFFFF",
+    "footage": "monochrome"
+  },
+  "fonts": "Anton titles, Montserrat Black captions (147 accent red).",
+  "background_text": "Red then white 3D words behind the presenter (174).",
+  "captions": "High-contrast punch captions, 1-3 words, key word red (099 + 105).",
+  "motion": "Impact shake + bass drop on the key claim (115 + 140).",
+  "sound": "Sub boom on the claim, whooshes on cuts.",
+  "best_for": "\"Stop doing this\" warnings, hot takes, exposés.",
+  "skills": [
+    "004",
+    "006",
+    "010",
+    "147",
+    "173",
+    "174",
+    "099",
+    "105",
+    "115",
+    "140",
+    "139",
+    "030"
+  ],
+  "sets": {
+    "147.accent": "#FF3B30",
+    "173.contrast": "1.45",
+    "174.colors": "#FF3B30,#FFFFFF",
+    "099.hl": "#FF3B30"
+  },
+  "folder": "formats/02_mono-red-alert",
+  "preview": "formats/02_mono-red-alert/preview.png",
+  "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,147,173,174,099,105,115,140,139,030 \"<video>\" --set 147.accent=#FF3B30 --set 173.contrast=1.45 --set 174.colors=#FF3B30,#FFFFFF --set 099.hl=#FF3B30",
+  "prompts": [
+    "make a reel in format 2",
+    "format 2",
+    "mono red alert style"
+  ]
+}

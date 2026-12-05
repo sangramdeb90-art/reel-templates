@@ -1,0 +1,44 @@
+{
+  "n": 4,
+  "slug": "neon-night",
+  "name": "Neon Night",
+  "tagline": "Dark crushed colour grade, neon glow captions, RGB glitch hits, whip-zoom hook.",
+  "footage": "Colour, crushed blacks (145), glow on highlights (144).",
+  "palette": {
+    "accent": "#00E5FF",
+    "accent2": "#FF2E88",
+    "text": "#FFFFFF",
+    "footage": "dark colour"
+  },
+  "fonts": "Clean tech sans (148).",
+  "background_text": "None.",
+  "captions": "Neon glow aura captions, cyan with pink key words (096).",
+  "motion": "Whip-zoom hook in the first 3 s (107), RGB glitch on punchlines (132).",
+  "sound": "Whoosh + shutter hits.",
+  "best_for": "Night gym, cars, tech, hype edits.",
+  "skills": [
+    "004",
+    "006",
+    "010",
+    "148",
+    "145",
+    "144",
+    "107",
+    "132",
+    "096",
+    "105",
+    "139",
+    "030"
+  ],
+  "sets": {
+    "096.hl": "#FF2E88"
+  },
+  "folder": "formats/04_neon-night",
+  "preview": "formats/04_neon-night/preview.png",
+  "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,148,145,144,107,132,096,105,139,030 \"<video>\" --set 096.hl=#FF2E88",
+  "prompts": [
+    "make a reel in format 4",
+    "format 4",
+    "neon night style"
+  ]
+}

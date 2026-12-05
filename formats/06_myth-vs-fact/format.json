@@ -1,0 +1,44 @@
+{
+  "n": 6,
+  "slug": "myth-vs-fact",
+  "name": "Myth vs Fact",
+  "tagline": "3D card flip MYTH -> FACT, red cross / green check slams, 3D captions, whip hook.",
+  "footage": "Original colour.",
+  "palette": {
+    "accent": "#34C759",
+    "accent2": "#FF3B30",
+    "text": "#FFFFFF",
+    "footage": "natural colour"
+  },
+  "fonts": "Bold viral impact (147).",
+  "background_text": "None.",
+  "captions": "3D extruded captions (091) with jumping pill on the key word (094).",
+  "motion": "Myth/fact card flip (124), cross/check slam (125), whip hook (107), interrupts (108).",
+  "sound": "Whoosh/pop (139).",
+  "best_for": "Fitness and nutrition myth-busting.",
+  "skills": [
+    "004",
+    "006",
+    "010",
+    "015",
+    "147",
+    "091",
+    "094",
+    "105",
+    "107",
+    "108",
+    "124",
+    "125",
+    "139",
+    "030"
+  ],
+  "sets": {},
+  "folder": "formats/06_myth-vs-fact",
+  "preview": "formats/06_myth-vs-fact/preview.png",
+  "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,015,147,091,094,105,107,108,124,125,139,030 \"<video>\"",
+  "prompts": [
+    "make a reel in format 6",
+    "format 6",
+    "myth vs fact style"
+  ]
+}
