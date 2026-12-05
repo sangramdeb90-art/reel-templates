@@ -1,0 +1,42 @@
+{
+  "n": 10,
+  "slug": "greenscreen-explainer",
+  "name": "Green-Screen Explainer",
+  "tagline": "Your screenshots, charts and photos fill the frame; you are cut out at the bottom corner, swapping sides with each new visual.",
+  "footage": "Visuals full-frame, you cut out with AI (no green screen) and parked bottom-left/right (175).",
+  "palette": {
+    "accent": "#64D2FF",
+    "text": "#FFFFFF",
+    "footage": "your visuals"
+  },
+  "fonts": "Clean tech modern (148).",
+  "background_text": "Your images (study, chart, tweet, product).",
+  "captions": "Full-sentence frosted-glass capsule captions near the top so they never cover the visual focus (095 y=20).",
+  "motion": "New visual + side swap every 4-6 s with a quick slide (175).",
+  "sound": "Clean voice, soft pops on swaps.",
+  "best_for": "Science-backed fitness claims, news, reacting to a post or study.",
+  "skills": [
+    "004",
+    "006",
+    "010",
+    "148",
+    "175",
+    "095",
+    "139",
+    "030"
+  ],
+  "sets": {
+    "175.images": "<img1.png|img2.png|...>",
+    "175.every": "5",
+    "175.outline": "10",
+    "095.y": "20"
+  },
+  "folder": "formats/10_greenscreen-explainer",
+  "preview": "formats/10_greenscreen-explainer/preview.png",
+  "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,148,175,095,139,030 \"<video>\" --set 175.images=<img1.png|img2.png|...> --set 175.every=5 --set 175.outline=10 --set 095.y=20",
+  "prompts": [
+    "make a reel in format 10",
+    "format 10",
+    "green-screen explainer style"
+  ]
+}

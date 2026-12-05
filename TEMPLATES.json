@@ -1,5 +1,5 @@
 {
-  "_how": "User says \"format N\" -> formats[N]. Run its skills as one recipe with the video-editing-skills engine, applying sets as --set id.param=value. Replace the example words with words from the actual video.",
+  "_how": "User says \"format N\" -> formats[N]. Run its skills as one recipe with the video-editing-skills engine, applying sets as --set id.param=value. Values in <angle brackets> are placeholders: fill them from the user (their clips/images/track) or ask once. Replace example words with words from the actual video.",
   "skills_repo": "https://github.com/sangramdeb90-art/video-editing-skills",
   "formats": {
     "1": {
@@ -348,6 +348,334 @@
         "make a reel in format 8",
         "format 8",
         "kinetic wall hook style"
+      ]
+    },
+    "9": {
+      "n": 9,
+      "slug": "split-stack-retention",
+      "name": "Split Stack Retention",
+      "tagline": "You on top, satisfying b-roll or gameplay underneath, phrase-jumping captions on the seam, a cut every few seconds.",
+      "footage": "Original colour, 50/50 top-bottom stack (110 me=top); bottom = any looping b-roll, gameplay or satisfying clip.",
+      "palette": {
+        "accent": "#FFD23F",
+        "text": "#FFFFFF",
+        "footage": "natural colour"
+      },
+      "fonts": "Bold viral impact (147).",
+      "background_text": "None.",
+      "captions": "White phrase captions with a jumping colour pill on the key word, sitting on the split line (094 y=50).",
+      "motion": "Pattern interrupt every ~4 s (108).",
+      "sound": "Pop on interrupts (139).",
+      "best_for": "Storytime, facts, long explanations that need extra retention.",
+      "skills": [
+        "004",
+        "006",
+        "010",
+        "147",
+        "110",
+        "108",
+        "094",
+        "139",
+        "030"
+      ],
+      "sets": {
+        "110.me": "top",
+        "110.with": "<bottom clip: b-roll / gameplay>",
+        "094.y": "50"
+      },
+      "folder": "formats/09_split-stack-retention",
+      "preview": "formats/09_split-stack-retention/preview.png",
+      "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,147,110,108,094,139,030 \"<video>\" --set 110.me=top --set 110.with=<bottom clip: b-roll / gameplay> --set 094.y=50",
+      "prompts": [
+        "make a reel in format 9",
+        "format 9",
+        "split stack retention style"
+      ]
+    },
+    "10": {
+      "n": 10,
+      "slug": "greenscreen-explainer",
+      "name": "Green-Screen Explainer",
+      "tagline": "Your screenshots, charts and photos fill the frame; you are cut out at the bottom corner, swapping sides with each new visual.",
+      "footage": "Visuals full-frame, you cut out with AI (no green screen) and parked bottom-left/right (175).",
+      "palette": {
+        "accent": "#64D2FF",
+        "text": "#FFFFFF",
+        "footage": "your visuals"
+      },
+      "fonts": "Clean tech modern (148).",
+      "background_text": "Your images (study, chart, tweet, product).",
+      "captions": "Full-sentence frosted-glass capsule captions near the top so they never cover the visual focus (095 y=20).",
+      "motion": "New visual + side swap every 4-6 s with a quick slide (175).",
+      "sound": "Clean voice, soft pops on swaps.",
+      "best_for": "Science-backed fitness claims, news, reacting to a post or study.",
+      "skills": [
+        "004",
+        "006",
+        "010",
+        "148",
+        "175",
+        "095",
+        "139",
+        "030"
+      ],
+      "sets": {
+        "175.images": "<img1.png|img2.png|...>",
+        "175.every": "5",
+        "175.outline": "10",
+        "095.y": "20"
+      },
+      "folder": "formats/10_greenscreen-explainer",
+      "preview": "formats/10_greenscreen-explainer/preview.png",
+      "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,148,175,095,139,030 \"<video>\" --set 175.images=<img1.png|img2.png|...> --set 175.every=5 --set 175.outline=10 --set 095.y=20",
+      "prompts": [
+        "make a reel in format 10",
+        "format 10",
+        "green-screen explainer style"
+      ]
+    },
+    "11": {
+      "n": 11,
+      "slug": "video-essay-explainer",
+      "name": "Video Essay Explainer",
+      "tagline": "One clean sans font, newspaper headline cut-outs, counting numbers and arrows that point at the evidence.",
+      "footage": "Original colour, light teal-orange (022 amount 0.5).",
+      "palette": {
+        "accent": "#FF9F0A",
+        "text": "#FFFFFF",
+        "footage": "natural colour"
+      },
+      "fonts": "Clean tech modern, one font throughout (148).",
+      "background_text": "None.",
+      "captions": "Typewriter snap captions (102).",
+      "motion": "Headline cut-out (135), odometer stat (128), arrow tracker (134), one every 8-10 s.",
+      "sound": "Low music ducked under the voice if you add a track (142).",
+      "best_for": "Deep-dive facts, history of a supplement, \"why X happens\".",
+      "skills": [
+        "004",
+        "006",
+        "010",
+        "148",
+        "022",
+        "135",
+        "128",
+        "134",
+        "102",
+        "105",
+        "139",
+        "030"
+      ],
+      "sets": {
+        "022.amount": "0.5"
+      },
+      "folder": "formats/11_video-essay-explainer",
+      "preview": "formats/11_video-essay-explainer/preview.png",
+      "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,148,022,135,128,134,102,105,139,030 \"<video>\" --set 022.amount=0.5",
+      "prompts": [
+        "make a reel in format 11",
+        "format 11",
+        "video essay explainer style"
+      ]
+    },
+    "12": {
+      "n": 12,
+      "slug": "static-talking-head",
+      "name": "Static Talking Head",
+      "tagline": "One locked shot, no jump cuts, no b-roll: just you and calm lowercase caption blocks slightly off-centre.",
+      "footage": "Original, untouched; only retakes removed (006), no silence chopping.",
+      "palette": {
+        "accent": "#FFFFFF",
+        "text": "#FFFFFF",
+        "footage": "natural colour"
+      },
+      "fonts": "Inter / Poppins regular (106 default).",
+      "background_text": "None.",
+      "captions": "Minimal lowercase blocks of up to 6 words, a little above centre (106 max_words=6 y=62).",
+      "motion": "None on purpose: the honesty is the hook.",
+      "sound": "Voice only.",
+      "best_for": "Personal stories, honest advice, confessions, coaching talk.",
+      "skills": [
+        "006",
+        "010",
+        "106",
+        "030"
+      ],
+      "sets": {
+        "106.max_words": "6",
+        "106.y": "62"
+      },
+      "folder": "formats/12_static-talking-head",
+      "preview": "formats/12_static-talking-head/preview.png",
+      "recipe": "python3 \"$VES/_core/ves.py\" recipe 006,010,106,030 \"<video>\" --set 106.max_words=6 --set 106.y=62",
+      "prompts": [
+        "make a reel in format 12",
+        "format 12",
+        "static talking head style"
+      ]
+    },
+    "13": {
+      "n": 13,
+      "slug": "transformation-after-first",
+      "name": "Transformation (After First)",
+      "tagline": "Show the result in second one, then rewind: before/after collage, wipe slider, freeze-frame outline and shutter hits.",
+      "footage": "Original colour; opens on the \"after\" photo/clip.",
+      "palette": {
+        "accent": "#FFD23F",
+        "text": "#FFFFFF",
+        "footage": "natural colour"
+      },
+      "fonts": "Bold viral impact (147).",
+      "background_text": "None.",
+      "captions": "Elastic bounce captions (101).",
+      "motion": "Then/now collage (123), before/after wipe (049), freeze-frame white outline (113), flash frames (114).",
+      "sound": "Camera shutter on reveals (141).",
+      "best_for": "Body transformations, room/gym makeovers, progress updates.",
+      "skills": [
+        "004",
+        "010",
+        "147",
+        "123",
+        "049",
+        "113",
+        "114",
+        "141",
+        "101",
+        "105",
+        "030"
+      ],
+      "sets": {
+        "123.then": "<before.jpg>",
+        "123.now": "<after.jpg>",
+        "123.then_label": "DAY 1",
+        "123.now_label": "DAY 90",
+        "049.after": "<after clip or photo>"
+      },
+      "folder": "formats/13_transformation-after-first",
+      "preview": "formats/13_transformation-after-first/preview.png",
+      "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,010,147,123,049,113,114,141,101,105,030 \"<video>\" --set 123.then=<before.jpg> --set 123.now=<after.jpg> --set 123.then_label=DAY 1 --set 123.now_label=DAY 90 --set 049.after=<after clip or photo>",
+      "prompts": [
+        "make a reel in format 13",
+        "format 13",
+        "transformation (after first) style"
+      ]
+    },
+    "14": {
+      "n": 14,
+      "slug": "documentary-cinematic",
+      "name": "Documentary Cinematic",
+      "tagline": "Phone-first cinematic: one restrained film grade, slow push-ins, grain and glow, captions only where needed.",
+      "footage": "Teal-orange film grade (022 amount 0.6), 35 mm grain + halation (025), slow Ken Burns push (032).",
+      "palette": {
+        "accent": "#F2C48D",
+        "text": "#FFFFFF",
+        "footage": "cinematic colour"
+      },
+      "fonts": "Editorial (149).",
+      "background_text": "None.",
+      "captions": "Minimal lowercase captions (106).",
+      "motion": "Slow push-ins only.",
+      "sound": "Natural sound, soft ambience.",
+      "best_for": "Day-in-the-life, journeys, training montages with a voice-over.",
+      "skills": [
+        "004",
+        "006",
+        "010",
+        "149",
+        "022",
+        "025",
+        "032",
+        "106",
+        "105",
+        "030"
+      ],
+      "sets": {
+        "022.amount": "0.6"
+      },
+      "folder": "formats/14_documentary-cinematic",
+      "preview": "formats/14_documentary-cinematic/preview.png",
+      "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,149,022,025,032,106,105,030 \"<video>\" --set 022.amount=0.6",
+      "prompts": [
+        "make a reel in format 14",
+        "format 14",
+        "documentary cinematic style"
+      ]
+    },
+    "15": {
+      "n": 15,
+      "slug": "beat-sync-montage",
+      "name": "Beat-Sync Montage",
+      "tagline": "No talking: speed ramps locked to the beat, flash frames on drops, shake and motion blur, loops back to the start.",
+      "footage": "Original colour, speed-ramped to the music (116).",
+      "palette": {
+        "accent": "#FFFFFF",
+        "text": "#FFFFFF",
+        "footage": "natural colour"
+      },
+      "fonts": "None needed.",
+      "background_text": "None.",
+      "captions": "None.",
+      "motion": "Velocity warp (116), beat flash (114), impact shake (115), motion blur (143), seamless loop (109).",
+      "sound": "The track carries it.",
+      "best_for": "Workout montages, PR attempts, car/gym b-roll edits.",
+      "skills": [
+        "116",
+        "114",
+        "115",
+        "143",
+        "109",
+        "030"
+      ],
+      "sets": {
+        "116.music": "<track.mp3>"
+      },
+      "folder": "formats/15_beat-sync-montage",
+      "preview": "formats/15_beat-sync-montage/preview.png",
+      "recipe": "python3 \"$VES/_core/ves.py\" recipe 116,114,115,143,109,030 \"<video>\" --set 116.music=<track.mp3>",
+      "prompts": [
+        "make a reel in format 15",
+        "format 15",
+        "beat-sync montage style"
+      ]
+    },
+    "16": {
+      "n": 16,
+      "slug": "pov-storytime",
+      "name": "POV Storytime",
+      "tagline": "POV hook text up top, DM and comment pop-ups that drive the story, typewriter captions, loops back to the start.",
+      "footage": "Original colour.",
+      "palette": {
+        "accent": "#34C759",
+        "text": "#FFFFFF",
+        "footage": "natural colour"
+      },
+      "fonts": "Bold viral impact (147).",
+      "background_text": "None.",
+      "captions": "Typewriter captions placed high (102 y=24) so pop-ups own the middle.",
+      "motion": "iMessage/DM pop-ups (126), comment-reply sticker (127), seamless loop (109).",
+      "sound": "Notification pops (139).",
+      "best_for": "\"POV: your coach sees your diet\", storytimes, replying to comments.",
+      "skills": [
+        "004",
+        "006",
+        "010",
+        "147",
+        "126",
+        "127",
+        "102",
+        "109",
+        "139",
+        "030"
+      ],
+      "sets": {
+        "102.y": "24"
+      },
+      "folder": "formats/16_pov-storytime",
+      "preview": "formats/16_pov-storytime/preview.png",
+      "recipe": "python3 \"$VES/_core/ves.py\" recipe 004,006,010,147,126,127,102,109,139,030 \"<video>\" --set 102.y=24",
+      "prompts": [
+        "make a reel in format 16",
+        "format 16",
+        "pov storytime style"
       ]
     }
   }
